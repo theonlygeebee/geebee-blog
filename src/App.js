@@ -1,0 +1,33 @@
+//import logo from './logo.svg';
+//import './App.css';
+import Navbar from'./Navbar';
+import Home from './Home';
+import { BrowserRouter as Router, Routes, Route }   from 'react-router-dom';
+import Create from './Create';
+import BlogDetails from './BlogDetails';
+import NotFound from './NotFound';
+
+function App() {
+
+  console.log({ Navbar, Home, Create, Router, Routes, Route });
+  //console.log("Navbar component:", Navbar);
+  //console.log("Home component:", Home);
+
+  return (
+    <Router>
+    <div className="App">
+      <Navbar/>
+      <div className="content"> 
+        <Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="/create" element={<Create />} />
+  <Route path="/blogs/:id" element={<BlogDetails />} />
+  <Route path="*" element={<NotFound />} />
+</Routes>
+      </div>
+    </div>
+    </Router>
+  );   
+}
+
+export default App;

@@ -1,0 +1,23 @@
+{
+  "blogs": [
+    {
+      "title": "My first Blog",
+      "body": "why do we use it?\nIt is longs established fact a reader will be distracted",
+      "author": "geebee",
+      "id": "1"
+    },
+    {
+      "title": "Opening Party",
+      "body": "why do we use it?\nIt is longs established fact a reader will be distracted",
+      "author": "gb",
+      "id": "2"
+    },
+    {
+      "title": "done!",
+      "body": "hello if you're here today. i completed this as a learning project.",
+      "author": "geebee",
+      "id": "bwp5X4j2yFI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
